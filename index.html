@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ILS Fundamentals</title>
+  <meta name="description" content="A self-paced course on Instrument Landing System theory for FAA engineers and technicians.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M2 16 L30 9 L30 23 Z" class="bm-sector"/>
+        <path d="M2 16 L30 16" class="bm-line"/>
+        <circle cx="30" cy="16" r="2.4" class="bm-dot"/>
+      </svg>
+      <span>ILS Fundamentals</span>
+    </a>
+    <nav class="topnav" aria-label="Main">
+      <a href="#/">Course home</a>
+      <a href="#/exam">Final exam</a>
+      <span class="progress-pill" id="progress-pill" title="Course progress">0%</span>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <p><strong>Training aid only.</strong> Values and procedures here are simplified for teaching. For operational, maintenance, or certification work, use the current FAA orders (e.g., Order 6750.24, Order 8200.1 / U.S. Standard Flight Inspection Manual), ICAO Annex 10 Volume I, and the AIM.</p>
+  </footer>
+
+  <!-- Core -->
+  <script src="js/util.js"></script>
+  <!-- Interactive diagrams -->
+  <script src="js/diagrams/overview.js"></script>
+  <script src="js/diagrams/signals.js"></script>
+  <script src="js/diagrams/localizer.js"></script>
+  <script src="js/diagrams/glideslope.js"></script>
+  <script src="js/diagrams/siting.js"></script>
+  <script src="js/diagrams/monitor.js"></script>
+  <!-- Course content -->
+  <script src="js/content/module1.js"></script>
+  <script src="js/content/module2.js"></script>
+  <script src="js/content/module3.js"></script>
+  <script src="js/content/module4.js"></script>
+  <script src="js/content/module5.js"></script>
+  <script src="js/content/module6.js"></script>
+  <!-- App -->
+  <script src="js/app.js"></script>
+</body>
+</html>
