@@ -53,7 +53,7 @@ rate of descent ≈ groundspeed (kt) · 101.3 · tan θ  (≈ 5.3 × groundspeed
 <div class="table-scroll"><table>
 <tr><th>Type</th><th>Antennas</th><th>Strengths</th><th>Limitations</th></tr>
 <tr><td>Null-reference</td><td>2 (CSB lower, SBO upper)</td><td>Simple, low cost</td><td>Strong low-angle radiation, so it needs a long, flat, clear ground plane</td></tr>
-<tr><td>Sideband-reference</td><td>2 (both carry CSB and SBO)</td><td>Less low-angle energy than null-reference</td><td>Still needs good terrain; more complex phasing</td></tr>
+<tr><td>Sideband-reference</td><td>2 (CSB and SBO lower, SBO upper)</td><td>Less low-angle energy than null-reference</td><td>Still needs good terrain; more complex phasing</td></tr>
 <tr><td>Capture-effect (M-array)</td><td>3, dual-frequency</td><td>Very little energy at low angles; works with poor or sloping terrain</td><td>Most complex and costly; sensitive to phasing</td></tr>
 </table></div>
 
